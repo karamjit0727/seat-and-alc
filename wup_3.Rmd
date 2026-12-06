@@ -50,7 +50,7 @@ favstats(alcohol~Seat,data=davisdata)
 
 The numerical summary shows that the students who sit in the back drink about 10 more ounces of alcohol a week than students who sit in the middle and back seats, who only drink about 2-3 ounces of alcohol a week.
 
-## Inferential Test
+## Inferential Tests
 
 ```{r}
 model1 <- aov(alcohol~Seat,data=davisdata)
@@ -67,4 +67,10 @@ The turkey graph shows there is a difference in average alcohol consumption betw
 
 ## Conclusions
 
+To answer: Is there a relationship between where you sit in class and how much you drink?  
 
+Yes. Our box plots show the median per week alcohol consumption and median range is higher for students that sit in the back versus students that sit in the front or the middle.
+
+Our numerical test shows the average amount of alcohol someone in the back consumed was 9.6 ounces, with the standard deviation being 13 ounces. The average for people in the middle was 3.3 ounces, with the standard deviation being 6.4 ounces. For students in the front, even lower, with their average being 1.8 ounces and the standard deviation being 3.9 ounces.
+
+Using the ANOVA, since our P value is less than 0.05, we reject the null hypothesis, so there is a relationship between where someone sits and how much they drink. Using the turkey graph, we also see a big difference in the average per week alcohol consumption of students sitting in the back compared to students sitting in the middle or the front.
