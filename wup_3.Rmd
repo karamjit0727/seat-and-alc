@@ -42,7 +42,7 @@ boxplot(alcohol~Seat,data=davisdata)
 ```
 The graph demonstrates that the median ounces of alcohol consumed per week is highest for students that sit in the back. Students that sit in the back also have the largest middle quaritle variance, and also the highest outlier. Students that sit in the middle have the most outliers that skew the data towards more ounces per week, and the front has the lowest.
 
-## Numerical Summarys 
+## Numerical Summary 
 
 ```{r}
 favstats(alcohol~Seat,data=davisdata)
@@ -50,7 +50,20 @@ favstats(alcohol~Seat,data=davisdata)
 
 The numerical summary shows that the students who sit in the back drink about 10 more ounces of alcohol a week than students who sit in the middle and back seats, who only drink about 2-3 ounces of alcohol a week.
 
-## Inferential Tests
+## Inferential Test
+
+```{r}
+model1 <- aov(alcohol~Seat,data=davisdata)
+summary.aov(model1)
+```
+
+The P value is 0.000116, which is less than 0.05. This means we  reject the null hypothesis. There us a relationship between where someone sits in the class and how many ounces of alcohol they consume a week.
+
+```{r}
+plot(TukeyHSD(model1))
+```
+
+The turkey graph shows there is a difference in average alcohol consumption between students that sit in the back versus students that sit in the middle or the front. There is not much of a difference in the average alcohol consumption between students that sit in the front and students that sit in the middle.
 
 ## Conclusions
 
