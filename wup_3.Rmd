@@ -27,6 +27,14 @@ $H_0$ There is no relationship between where someone sits and how much they drin
 
 $H_A$ There is a relationship between where someone sits and how much they drink
 
+# Methods
+
+Seat is categorical  
+Alcohol is numerical (how much someone drinks)  
+We will be using the numerical-categorical helper file
+
+# Data summaries
+
 ## Now plot the data
 
 
