@@ -389,6 +389,15 @@ lowest.</p>
 </div>
 <div id="numerical-summarys" class="section level2">
 <h2>Numerical Summarys</h2>
+<pre class="r"><code>favstats(alcohol~Seat,data=davisdata)</code></pre>
+<pre><code>##     Seat min   Q1 median    Q3 max     mean        sd  n missing
+## 1   Back   0 0.75      4 14.25  55 9.625000 12.963970 32       0
+## 2  Front   0 0.00      0  2.00  20 1.803030  3.878908 33       0
+## 3 Middle   0 0.00      1  3.00  35 3.283133  6.353025 83       0</code></pre>
+<p>The numerical summary shows that the students who sit in the back
+drink about 10 more ounces of alcohol a week than students who sit in
+the middle and back seats, who only drink about 2-3 ounces of alcohol a
+week.</p>
 </div>
 <div id="inferential-tests" class="section level2">
 <h2>Inferential Tests</h2>
