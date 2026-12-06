@@ -35,10 +35,12 @@ We will be using the numerical-categorical helper file
 
 # Data summaries
 
-## Now plot the data
-
-
 ## Now add in boxplot
+
+```{r}
+boxplot(alcohol~Seat,data=davisdata)
+```
+The graph demonstrates that the median ounces of alcohol consumed per week is highest for students that sit in the back. Students that sit in the back also have the largest middle quaritle variance, and also the highest outlier. Students that sit in the middle have the most outliers that skew the data towards more ounces per week, and the front has the lowest.
 
 
   
